@@ -1,0 +1,9 @@
+# Azure Function files
+local.settings.json
+__pycache__/
+*.pyc
+.python_packages/
+.venv/
+venv/
+.vscode/
+.funcignore

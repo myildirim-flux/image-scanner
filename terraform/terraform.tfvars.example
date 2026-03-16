@@ -1,0 +1,23 @@
+# Terraform Variables Example
+# Copy this file to terraform.tfvars and fill in your values
+
+# Azure Configuration
+subscription_id      = "YOUR_AZURE_SUBSCRIPTION_ID"
+location             = "swedencentral"  # or "francecentral"
+environment          = "production"
+
+# Resource Naming (must be globally unique)
+resource_group_name  = "devsecops-pipeline-rg"
+storage_account_name = "youruniquestorage123"  # 3-24 chars, lowercase alphanumeric only
+function_app_name    = "your-scanner-function"  # globally unique
+
+# Scanner Configuration
+scanner_image = "ghcr.io/YOUR_USERNAME/devsecops-scanner:latest"
+
+# Azure OpenAI (Create manually in Azure Portal first)
+azure_openai_endpoint    = "https://YOUR_OPENAI_RESOURCE.openai.azure.com/"
+azure_openai_key         = "YOUR_AZURE_OPENAI_KEY"
+azure_openai_deployment  = "gpt-5-mini"  # or your deployment name
+
+# Resend Email Service (Sign up at https://resend.com)
+resend_api_key = "re_YOUR_RESEND_API_KEY"
