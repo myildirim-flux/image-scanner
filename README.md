@@ -15,6 +15,9 @@
   <br/>
 
   <p align="center">
+    <a href="https://github.com/myildirim-flux/image-scanner/actions/workflows/test.yml">
+      <img src="https://github.com/myildirim-flux/image-scanner/actions/workflows/test.yml/badge.svg" alt="Test Suite"/>
+    </a>
     <img src="https://img.shields.io/badge/Terraform-1.6+-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
     <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
     <img src="https://img.shields.io/badge/Docker-Container-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>

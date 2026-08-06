@@ -3,6 +3,6 @@ azure-storage-blob==12.19.0
 azure-identity==1.16.0
 azure-mgmt-containerinstance==10.1.0
 requests==2.31.0
-resend==0.7.0
+resend>=0.7.0
 opencensus-ext-azure==1.1.13
 opencensus-ext-logging==0.1.1
